@@ -1,0 +1,51 @@
+```
+# Executable files
+vidtighten
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.class
+*.o
+*.obj
+*.a
+*.lib
+dist/
+build/
+target/
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+node_modules/
+
+# System files
+.DS_Store
+Thumbs.db
+```
